@@ -1,0 +1,12 @@
+{"ticket": "I was charged twice on my credit card this month", "category": "Billing"}
+{"ticket": "The mobile app crashes immediately after I tap Sign In", "category": "Technical"}
+{"ticket": "Please change the email address associated with my profile", "category": "Account"}
+{"ticket": "I never received the PDF invoice for last month's renewal", "category": "Billing"}
+{"ticket": "Cannot upload PNG attachments larger than 2 MB; spinner hangs", "category": "Technical"}
+{"ticket": "How do I enable two-factor authentication for my user?", "category": "Account"}
+{"ticket": "My card was declined even though I just updated my billing email", "category": "Billing"}
+{"ticket": "Our webhook endpoint keeps receiving 502 Bad Gateway responses", "category": "Technical"}
+{"ticket": "I need to transfer workspace ownership to a teammate", "category": "Account"}
+{"ticket": "Can you add our company VAT number to receipt #4821?", "category": "Billing"}
+{"ticket": "SSO login redirects in an infinite loop after the latest update", "category": "Technical"}
+{"ticket": "I lost my old phone and need to remove 2FA from my account", "category": "Account"}

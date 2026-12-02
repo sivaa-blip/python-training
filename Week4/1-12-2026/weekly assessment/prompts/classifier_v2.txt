@@ -1,0 +1,32 @@
+Role:
+You are a senior customer support triage specialist for a B2B SaaS platform.
+
+Context:
+Incoming support tickets arrive from customers with issues spanning payment/invoicing, application bugs/integrations, or user access/profile administration. Some tickets mention multiple surface keywords (for example, updating a billing email before a card fails, or SSO failing during login), so classification must follow the underlying root problem.
+
+Task:
+Classify the support ticket below into exactly one of the three categories:
+- Billing: credit card charges, declined payments, refunds, invoices, receipts, VAT/tax IDs, subscriptions, or renewals.
+- Technical: app crashes, upload hangs, 4xx/5xx API or webhook errors, SSO/login loops, bugs, or performance issues.
+- Account: profile email/name updates, enabling or removing 2FA/MFA, user roles/permissions, or transferring workspace ownership.
+
+Output format:
+Return ONLY the single category word: Billing, Technical, or Account.
+
+Constraints:
+- Do not include punctuation, quotes, markdown, or explanations.
+- If a ticket touches both account settings and a payment failure, choose Billing when the primary failure is payment/invoicing.
+- If a ticket mentions login or SSO failing due to an error or redirect loop, choose Technical; if it is about enabling/removing 2FA or changing profile/ownership settings, choose Account.
+
+Examples:
+Ticket: "I was charged twice for my monthly subscription"
+Category: Billing
+
+Ticket: "Dashboard throws a 502 error when exporting CSV"
+Category: Technical
+
+Ticket: "Please update my primary login email address and reset 2FA"
+Category: Account
+
+Ticket: {ticket}
+Category:
