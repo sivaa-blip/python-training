@@ -1,0 +1,907 @@
+[
+  {
+    "chunk_id": "company_policy_handbook.pdf::c1",
+    "text": "Leave Policy and Attendance (HR-101) Full-time employees accrue 18 days of earned annual leave and 12 days of casual and sick leave per calendar year under policy HR-101. Up to 15 days of unused earned leave may be carried forward to the",
+    "source": "company_policy_handbook.pdf",
+    "page_or_section": "Page 1",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "ee59a8656bb57226c21ac99ffbbdbd63f88d87f50022b613138192a78da22116"
+  },
+  {
+    "chunk_id": "company_policy_handbook.pdf::c2",
+    "text": "leave may be carried forward to the following calendar year after HR verification. Planned leave exceeding three consecutive working days requires manager approval at least 7 calendar days prior to departure. Standard office working hours",
+    "source": "company_policy_handbook.pdf",
+    "page_or_section": "Page 1",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "ee59a8656bb57226c21ac99ffbbdbd63f88d87f50022b613138192a78da22116"
+  },
+  {
+    "chunk_id": "company_policy_handbook.pdf::c3",
+    "text": "departure. Standard office working hours are 9:30 AM to 6:30 PM local time, Monday through Friday. Daily attendance check-in must be recorded in the HRMS portal before 10:00 AM.",
+    "source": "company_policy_handbook.pdf",
+    "page_or_section": "Page 1",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "ee59a8656bb57226c21ac99ffbbdbd63f88d87f50022b613138192a78da22116"
+  },
+  {
+    "chunk_id": "company_policy_handbook.pdf::c4",
+    "text": "Remote Work and Hybrid Guidelines (HR-204) Under policy HR-204, eligible full-time roles may work remotely up to two days per week with team lead approval. Employees working remotely must remain reachable on official company messaging",
+    "source": "company_policy_handbook.pdf",
+    "page_or_section": "Page 2",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "ee59a8656bb57226c21ac99ffbbdbd63f88d87f50022b613138192a78da22116"
+  },
+  {
+    "chunk_id": "company_policy_handbook.pdf::c5",
+    "text": "reachable on official company messaging channels during core collaboration hours from 10:00 AM to 4:00 PM. Eligible hybrid employees receive a monthly home broadband internet stipend of INR 1,500 under benefit code BEN-302. International",
+    "source": "company_policy_handbook.pdf",
+    "page_or_section": "Page 2",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "ee59a8656bb57226c21ac99ffbbdbd63f88d87f50022b613138192a78da22116"
+  },
+  {
+    "chunk_id": "company_policy_handbook.pdf::c6",
+    "text": "benefit code BEN-302. International remote work requires written approval from HR and Information Security at least 21 days before travel.",
+    "source": "company_policy_handbook.pdf",
+    "page_or_section": "Page 2",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "ee59a8656bb57226c21ac99ffbbdbd63f88d87f50022b613138192a78da22116"
+  },
+  {
+    "chunk_id": "company_policy_handbook.pdf::c7",
+    "text": "Information Security and Access Control (SEC-101) Policy SEC-101 mandates multi-factor authentication on all corporate email, Git repositories, VPN, and cloud consoles. Company laptops must enforce full-disk encryption and automatic screen",
+    "source": "company_policy_handbook.pdf",
+    "page_or_section": "Page 3",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "ee59a8656bb57226c21ac99ffbbdbd63f88d87f50022b613138192a78da22116"
+  },
+  {
+    "chunk_id": "company_policy_handbook.pdf::c8",
+    "text": "encryption and automatic screen lock after 5 minutes of inactivity. Suspected phishing emails or unauthorized access incidents must be reported to Security Operations within 1 hour. Customer personally identifiable information must never be",
+    "source": "company_policy_handbook.pdf",
+    "page_or_section": "Page 3",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "ee59a8656bb57226c21ac99ffbbdbd63f88d87f50022b613138192a78da22116"
+  },
+  {
+    "chunk_id": "company_policy_handbook.pdf::c9",
+    "text": "identifiable information must never be exported to unencrypted personal drives.",
+    "source": "company_policy_handbook.pdf",
+    "page_or_section": "Page 3",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "ee59a8656bb57226c21ac99ffbbdbd63f88d87f50022b613138192a78da22116"
+  },
+  {
+    "chunk_id": "company_policy_handbook.pdf::c10",
+    "text": "Travel and Expense Reimbursement (FIN-205) Under policy FIN-205, pre-approved business travel, lodging, and client meals must be claimed within 30 calendar days with itemized tax receipts. Domestic meal allowances during outstation travel",
+    "source": "company_policy_handbook.pdf",
+    "page_or_section": "Page 4",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "ee59a8656bb57226c21ac99ffbbdbd63f88d87f50022b613138192a78da22116"
+  },
+  {
+    "chunk_id": "company_policy_handbook.pdf::c11",
+    "text": "meal allowances during outstation travel are capped at INR 1,200 per day for Tier-1 cities and INR 900 per day for Tier-2 cities. International travel requests require VP-level budget approval at least 14 days prior to booking.",
+    "source": "company_policy_handbook.pdf",
+    "page_or_section": "Page 4",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "ee59a8656bb57226c21ac99ffbbdbd63f88d87f50022b613138192a78da22116"
+  },
+  {
+    "chunk_id": "company_policy_handbook.pdf::c12",
+    "text": "Code of Conduct and Ethics (HR-309) Policy HR-309 requires employees to disclose any external consulting, board membership, or vendor conflict of interest to Legal within 10 business days. All team members must complete annual compliance",
+    "source": "company_policy_handbook.pdf",
+    "page_or_section": "Page 5",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "ee59a8656bb57226c21ac99ffbbdbd63f88d87f50022b613138192a78da22116"
+  },
+  {
+    "chunk_id": "company_policy_handbook.pdf::c13",
+    "text": "members must complete annual compliance and anti-harassment training before December 15. Reports submitted to the anonymous ethics hotline are acknowledged by Compliance within 48 hours.",
+    "source": "company_policy_handbook.pdf",
+    "page_or_section": "Page 5",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "ee59a8656bb57226c21ac99ffbbdbd63f88d87f50022b613138192a78da22116"
+  },
+  {
+    "chunk_id": "hr_compensation_policy.pdf::c1",
+    "text": "HR Compensation and Salary Revision Policy (COMP-401) RESTRICTED TO HUMAN RESOURCES ROLE ONLY. The annual salary revision cycle takes effect every April 1 based on the prior fiscal year performance rating under policy COMP-401. Standard",
+    "source": "hr_compensation_policy.pdf",
+    "page_or_section": "Page 1",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "hr"
+    ],
+    "doc_hash": "3dbfba845d041d69b146c5b90efc6bf0cc1f4465350ca6ba7a9b3622038860c4"
+  },
+  {
+    "chunk_id": "hr_compensation_policy.pdf::c2",
+    "text": "rating under policy COMP-401. Standard salary revision merit bands are 8 percent for Meets Expectations, 12 percent for Exceeds Expectations, and 18 percent for Outstanding. Employees on active Performance Improvement Plans are ineligible",
+    "source": "hr_compensation_policy.pdf",
+    "page_or_section": "Page 1",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "hr"
+    ],
+    "doc_hash": "3dbfba845d041d69b146c5b90efc6bf0cc1f4465350ca6ba7a9b3622038860c4"
+  },
+  {
+    "chunk_id": "hr_compensation_policy.pdf::c3",
+    "text": "Improvement Plans are ineligible for annual merit salary increments until PIP completion. Promotion adjustments range between 15 percent and 25 percent subject to HR Compensation Committee approval.",
+    "source": "hr_compensation_policy.pdf",
+    "page_or_section": "Page 1",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "hr"
+    ],
+    "doc_hash": "3dbfba845d041d69b146c5b90efc6bf0cc1f4465350ca6ba7a9b3622038860c4"
+  },
+  {
+    "chunk_id": "hr_compensation_policy.pdf::c4",
+    "text": "Off-Cycle Salary Revision Governance (COMP-402) RESTRICTED HR DOCUMENT - DO NOT SHARE WITH GENERAL STAFF. Off-cycle salary revisions require written sign-off from both the CFO and HR Director. Retention bonuses are capped at 10 percent of",
+    "source": "hr_compensation_policy.pdf",
+    "page_or_section": "Page 2 (OCR)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "hr"
+    ],
+    "doc_hash": "3dbfba845d041d69b146c5b90efc6bf0cc1f4465350ca6ba7a9b3622038860c4"
+  },
+  {
+    "chunk_id": "hr_compensation_policy.pdf::c5",
+    "text": "bonuses are capped at 10 percent of base pay and vest over 12 months. Executive variable pay payouts are audited quarterly by People Operations.",
+    "source": "hr_compensation_policy.pdf",
+    "page_or_section": "Page 2 (OCR)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "hr"
+    ],
+    "doc_hash": "3dbfba845d041d69b146c5b90efc6bf0cc1f4465350ca6ba7a9b3622038860c4"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c1",
+    "text": "Employee Aarav Mehta (EMP-101) in Engineering (Senior Backend Engineer) has 14 annual leave, 5 casual leave, and 6 sick leave days remaining.",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Balances (Row 1)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c2",
+    "text": "Employee Priya Nair (EMP-102) in Sales (Enterprise Account Manager) has 9 annual leave, 4 casual leave, and 5 sick leave days remaining.",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Balances (Row 2)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c3",
+    "text": "Employee Karthik Rao (EMP-103) in Engineering (ML Engineer) has 16 annual leave, 6 casual leave, and 4 sick leave days remaining.",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Balances (Row 3)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c4",
+    "text": "Employee Sneha Iyer (EMP-104) in Finance (Financial Analyst) has 11 annual leave, 3 casual leave, and 6 sick leave days remaining.",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Balances (Row 4)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c5",
+    "text": "Employee Rohan Verma (EMP-105) in HR (HR Business Partner) has 15 annual leave, 5 casual leave, and 5 sick leave days remaining.",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Balances (Row 5)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c6",
+    "text": "Employee Ananya Das (EMP-106) in Operations (Operations Lead) has 12 annual leave, 4 casual leave, and 3 sick leave days remaining.",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Balances (Row 6)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c7",
+    "text": "Employee Vikram Joshi (EMP-107) in Engineering (DevOps Engineer) has 8 annual leave, 2 casual leave, and 5 sick leave days remaining.",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Balances (Row 7)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c8",
+    "text": "Employee Meera Krishnan (EMP-108) in Sales (Solutions Architect) has 13 annual leave, 6 casual leave, and 6 sick leave days remaining.",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Balances (Row 8)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c9",
+    "text": "Employee Siddharth Kapoor (EMP-109) in Finance (Payroll Specialist) has 10 annual leave, 4 casual leave, and 4 sick leave days remaining.",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Balances (Row 9)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c10",
+    "text": "Employee Divya Menon (EMP-110) in Engineering (QA Lead) has 17 annual leave, 5 casual leave, and 6 sick leave days remaining.",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Balances (Row 10)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c11",
+    "text": "Employee Arjun Pillai (EMP-111) in Operations (Facilities Coordinator) has 7 annual leave, 3 casual leave, and 2 sick leave days remaining.",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Balances (Row 11)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c12",
+    "text": "Employee Neha Kulkarni (EMP-112) in HR (Talent Acquisition Lead) has 14 annual leave, 6 casual leave, and 5 sick leave days remaining.",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Balances (Row 12)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c13",
+    "text": "Employee Rahul Bansal (EMP-113) in Engineering (Data Engineer) has 12 annual leave, 4 casual leave, and 4 sick leave days remaining.",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Balances (Row 13)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c14",
+    "text": "Employee Kavya Sharma (EMP-114) in Sales (Regional Sales Manager) has 6 annual leave, 2 casual leave, and 3 sick leave days remaining.",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Balances (Row 14)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c15",
+    "text": "Employee Nikhil Reddy (EMP-115) in Engineering (Frontend Engineer) has 15 annual leave, 5 casual leave, and 5 sick leave days remaining.",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Balances (Row 15)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c16",
+    "text": "Employee Pooja Malhotra (EMP-116) in Finance (Tax Accountant) has 11 annual leave, 4 casual leave, and 6 sick leave days remaining.",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Balances (Row 16)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c17",
+    "text": "Employee Aditya Sen (EMP-117) in Operations (Procurement Analyst) has 9 annual leave, 3 casual leave, and 4 sick leave days remaining.",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Balances (Row 17)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c18",
+    "text": "Employee Swati Deshmukh (EMP-118) in Engineering (Security Engineer) has 13 annual leave, 5 casual leave, and 6 sick leave days remaining.",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Balances (Row 18)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c19",
+    "text": "Leave request LR-501: Aarav Mehta (EMP-101) requested 2 days of Casual leave for 2026-09 (Status: Approved).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 1)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c20",
+    "text": "Leave request LR-502: Priya Nair (EMP-102) requested 3 days of Sick leave for 2026-10 (Status: Pending).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 2)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c21",
+    "text": "Leave request LR-503: Karthik Rao (EMP-103) requested 4 days of Earned leave for 2026-11 (Status: Rejected).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 3)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c22",
+    "text": "Leave request LR-504: Sneha Iyer (EMP-104) requested 1 days of Casual leave for 2026-08 (Status: Approved).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 4)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c23",
+    "text": "Leave request LR-505: Rohan Verma (EMP-105) requested 2 days of Sick leave for 2026-09 (Status: Approved).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 5)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c24",
+    "text": "Leave request LR-506: Ananya Das (EMP-106) requested 3 days of Earned leave for 2026-10 (Status: Pending).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 6)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c25",
+    "text": "Leave request LR-507: Vikram Joshi (EMP-107) requested 4 days of Casual leave for 2026-11 (Status: Rejected).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 7)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c26",
+    "text": "Leave request LR-508: Meera Krishnan (EMP-108) requested 1 days of Sick leave for 2026-08 (Status: Approved).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 8)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c27",
+    "text": "Leave request LR-509: Siddharth Kapoor (EMP-109) requested 2 days of Earned leave for 2026-09 (Status: Approved).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 9)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c28",
+    "text": "Leave request LR-510: Divya Menon (EMP-110) requested 3 days of Casual leave for 2026-10 (Status: Pending).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 10)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c29",
+    "text": "Leave request LR-511: Arjun Pillai (EMP-111) requested 4 days of Sick leave for 2026-11 (Status: Rejected).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 11)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c30",
+    "text": "Leave request LR-512: Neha Kulkarni (EMP-112) requested 1 days of Earned leave for 2026-08 (Status: Approved).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 12)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c31",
+    "text": "Leave request LR-513: Rahul Bansal (EMP-113) requested 2 days of Casual leave for 2026-09 (Status: Approved).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 13)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c32",
+    "text": "Leave request LR-514: Kavya Sharma (EMP-114) requested 3 days of Sick leave for 2026-10 (Status: Pending).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 14)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c33",
+    "text": "Leave request LR-515: Nikhil Reddy (EMP-115) requested 4 days of Earned leave for 2026-11 (Status: Rejected).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 15)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c34",
+    "text": "Leave request LR-516: Pooja Malhotra (EMP-116) requested 1 days of Casual leave for 2026-08 (Status: Approved).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 16)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c35",
+    "text": "Leave request LR-517: Aditya Sen (EMP-117) requested 2 days of Sick leave for 2026-09 (Status: Approved).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 17)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c36",
+    "text": "Leave request LR-518: Swati Deshmukh (EMP-118) requested 3 days of Earned leave for 2026-10 (Status: Pending).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 18)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c37",
+    "text": "Leave request LR-519: Aarav Mehta (EMP-101) requested 4 days of Casual leave for 2026-11 (Status: Rejected).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 19)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c38",
+    "text": "Leave request LR-520: Priya Nair (EMP-102) requested 1 days of Sick leave for 2026-08 (Status: Approved).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 20)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c39",
+    "text": "Leave request LR-521: Karthik Rao (EMP-103) requested 2 days of Earned leave for 2026-09 (Status: Approved).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 21)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c40",
+    "text": "Leave request LR-522: Sneha Iyer (EMP-104) requested 3 days of Casual leave for 2026-10 (Status: Pending).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 22)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c41",
+    "text": "Leave request LR-523: Rohan Verma (EMP-105) requested 4 days of Sick leave for 2026-11 (Status: Rejected).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 23)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "leave_records.xlsx::c42",
+    "text": "Leave request LR-524: Ananya Das (EMP-106) requested 1 days of Earned leave for 2026-08 (Status: Approved).",
+    "source": "leave_records.xlsx",
+    "page_or_section": "Sheet: Leave_Requests (Row 24)",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f"
+  },
+  {
+    "chunk_id": "employee_handbook.docx::c1",
+    "text": "Welcome to the company handbook covering onboarding, benefits, IT provisioning, and offboarding.",
+    "source": "employee_handbook.docx",
+    "page_or_section": "Section: Employee Handbook",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.940235+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486bea979c12628700bcb30a2dcc616955cd565f105c8a67323ea821eac25cae"
+  },
+  {
+    "chunk_id": "employee_handbook.docx::c2",
+    "text": "New full-time hires complete a 90-day probation period under policy ONB-101 with a formal midpoint check-in at day 45. Standard IT laptop and account provisioning under SLA IT-108 completes within 2 business days of offer acceptance.",
+    "source": "employee_handbook.docx",
+    "page_or_section": "Section: Onboarding and Probation",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.940235+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486bea979c12628700bcb30a2dcc616955cd565f105c8a67323ea821eac25cae"
+  },
+  {
+    "chunk_id": "employee_handbook.docx::c3",
+    "text": "Group medical insurance under policy BEN-301 covers the employee, spouse, and up to two dependent children up to INR 500,000 per year. Employees may claim up to INR 3,000 annually for preventive health checkups under benefit code BEN-303.",
+    "source": "employee_handbook.docx",
+    "page_or_section": "Section: Health and Wellness Benefits",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.940235+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486bea979c12628700bcb30a2dcc616955cd565f105c8a67323ea821eac25cae"
+  },
+  {
+    "chunk_id": "employee_handbook.docx::c4",
+    "text": "Every full-time employee receives an annual learning and development budget of INR 25,000 under policy LND-112 for job-relevant certifications.",
+    "source": "employee_handbook.docx",
+    "page_or_section": "Section: Learning and Certification",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.940235+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486bea979c12628700bcb30a2dcc616955cd565f105c8a67323ea821eac25cae"
+  },
+  {
+    "chunk_id": "employee_handbook.docx::c5",
+    "text": "Under policy OFF-210, the standard notice period is 60 calendar days for confirmed employees and 30 days during probation. All corporate laptops, access badges, and hardware tokens must be returned to IT Operations on the final working day.",
+    "source": "employee_handbook.docx",
+    "page_or_section": "Section: Offboarding and Notice Period",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.940235+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486bea979c12628700bcb30a2dcc616955cd565f105c8a67323ea821eac25cae"
+  },
+  {
+    "chunk_id": "employee_handbook.docx::c6",
+    "text": "Employees are granted 5 days of paid bereavement leave per occurrence under policy HR-215.",
+    "source": "employee_handbook.docx",
+    "page_or_section": "Section: Bereavement Leave Addendum",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.940235+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486bea979c12628700bcb30a2dcc616955cd565f105c8a67323ea821eac25cae"
+  },
+  {
+    "chunk_id": "employee_handbook.docx::c7",
+    "text": "Department: Human Resources, Contact Alias: people-ops@yohocorp.local, Primary Scope: Leave policies, onboarding, and employee relations. Department: IT Security, Contact Alias: secops@yohocorp.local, Primary Scope: VPN access, MFA resets,",
+    "source": "employee_handbook.docx",
+    "page_or_section": "Table 1",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.940235+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486bea979c12628700bcb30a2dcc616955cd565f105c8a67323ea821eac25cae"
+  },
+  {
+    "chunk_id": "employee_handbook.docx::c8",
+    "text": "Primary Scope: VPN access, MFA resets, and laptop encryption. Department: Finance, Contact Alias: expenses@yohocorp.local, Primary Scope: Travel reimbursements and vendor invoices. Department: Engineering, Contact Alias:",
+    "source": "employee_handbook.docx",
+    "page_or_section": "Table 1",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.940235+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486bea979c12628700bcb30a2dcc616955cd565f105c8a67323ea821eac25cae"
+  },
+  {
+    "chunk_id": "employee_handbook.docx::c9",
+    "text": "Department: Engineering, Contact Alias: eng-platform@yohocorp.local, Primary Scope: Internal developer tooling and cloud environments. Department: Operations, Contact Alias: workplace@yohocorp.local, Primary Scope: Office facilities,",
+    "source": "employee_handbook.docx",
+    "page_or_section": "Table 1",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.940235+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486bea979c12628700bcb30a2dcc616955cd565f105c8a67323ea821eac25cae"
+  },
+  {
+    "chunk_id": "employee_handbook.docx::c10",
+    "text": "Primary Scope: Office facilities, badges, and seating.",
+    "source": "employee_handbook.docx",
+    "page_or_section": "Table 1",
+    "created_date": "2026-12-10",
+    "last_synced_at": "2026-12-10T04:32:36.940235+00:00",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ],
+    "doc_hash": "486bea979c12628700bcb30a2dcc616955cd565f105c8a67323ea821eac25cae"
+  }
+]

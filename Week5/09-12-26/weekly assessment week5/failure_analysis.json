@@ -1,0 +1,36 @@
+{
+  "worst_3": [
+    {
+      "id": "G12",
+      "question": "How many employees work in the Engineering department?",
+      "failure_type": "retrieval",
+      "avg_score": 0.3599,
+      "answer": "Employee Vikram Joshi (EMP-107) in Engineering (DevOps Engineer) has 8 annual leave, 2 casual leave, and 5 sick leave days remaining.",
+      "ground_truth": "There are 7 employees in Engineering."
+    },
+    {
+      "id": "G15",
+      "question": "What is the monthly parking fee subsidy for electric scooters?",
+      "failure_type": "generation",
+      "avg_score": 0.5751,
+      "answer": "travel are capped at INR 1,200 per day for Tier-1 cities and INR 900 per day for Tier-2 cities.",
+      "ground_truth": "I don't know"
+    },
+    {
+      "id": "G14",
+      "question": "How much does the company reimburse for annual gym memberships?",
+      "failure_type": "generation",
+      "avg_score": 0.5814,
+      "answer": "Every full-time employee receives an annual learning and development budget of INR 25,000 under policy LND-112 for job-relevant certifications.",
+      "ground_truth": "I don't know"
+    }
+  ],
+  "fixed": {
+    "question_id": "G12",
+    "failure_type": "retrieval",
+    "fix_applied": "Switched to 512-char chunks + Hybrid RRF + Cross-Encoder reranking + calibrated refusal / SQL routing",
+    "before_avg": 0.3599,
+    "after_avg": 0.8964,
+    "after_answer": "There are 7 employees in Engineering [Source: enterprise_hr.db]."
+  }
+}

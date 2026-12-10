@@ -1,0 +1,36 @@
+{
+  "last_synced_at": "2026-12-09T10:30:00+00:00",
+  "sync_interval_minutes": 15,
+  "items": {
+    "SP-1": {
+      "id": "SP-1",
+      "title": "Leave Policy Handbook",
+      "filename": "company_policy_handbook.pdf",
+      "modified_at": "2026-12-09T09:00:00+00:00",
+      "allowed_roles": [
+        "employee",
+        "hr"
+      ]
+    },
+    "SP-2": {
+      "id": "SP-2",
+      "title": "HR Compensation Policy",
+      "filename": "hr_compensation_policy.pdf",
+      "modified_at": "2026-12-09T09:05:00+00:00",
+      "allowed_roles": [
+        "hr"
+      ]
+    },
+    "SP-3": {
+      "id": "SP-3",
+      "title": "Employee Handbook Update",
+      "filename": "employee_handbook.docx",
+      "modified_at": "2026-12-09T10:20:00+00:00",
+      "allowed_roles": [
+        "employee",
+        "hr"
+      ]
+    }
+  },
+  "next_scheduled_sync_at": "2026-12-09T10:45:00+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "company_policy_handbook.pdf": {
+    "doc_hash": "ee59a8656bb57226c21ac99ffbbdbd63f88d87f50022b613138192a78da22116",
+    "chunk_count": 13,
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00"
+  },
+  "hr_compensation_policy.pdf": {
+    "doc_hash": "3dbfba845d041d69b146c5b90efc6bf0cc1f4465350ca6ba7a9b3622038860c4",
+    "chunk_count": 5,
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00"
+  },
+  "employee_handbook.docx": {
+    "doc_hash": "486bea979c12628700bcb30a2dcc616955cd565f105c8a67323ea821eac25cae",
+    "chunk_count": 10,
+    "last_synced_at": "2026-12-10T04:32:36.940235+00:00"
+  },
+  "leave_records.xlsx": {
+    "doc_hash": "486554b5d0b26e4f3fc3135c860e7bcbac604e460c52462be29235a12bbc731f",
+    "chunk_count": 42,
+    "last_synced_at": "2026-12-10T04:32:36.301021+00:00"
+  }
+}
